@@ -1,0 +1,68 @@
+[2026-07-29T09:18:49.831Z] INFO  [SessionTracker] Config saved to C:\Users\rsubi\.jolli\jollimemory
+[2026-07-29T09:18:52.227Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Iw (fresh repo or backend read failed)
+[2026-07-29T09:18:52.562Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\rsubi\ai-shopify-template-builder
+[2026-07-29T09:18:53.339Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-29T09:18:53.662Z] INFO  [bridge] Own dist-paths/vscode missing, stale, or pointing elsewhere — re-enabling
+[2026-07-29T09:18:53.662Z] INFO  [bridge] enable() called
+[2026-07-29T09:18:53.776Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\rsubi\ai-shopify-template-builder
+[2026-07-29T09:18:54.427Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-29T09:18:54.450Z] INFO  [Installer] Installing Jolli Memory hooks
+[2026-07-29T09:18:55.047Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=0, summaries=0, codex=true/undefined, gemini=true/undefined, enabledWorktrees=0, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
+[2026-07-29T09:18:55.053Z] INFO  [initialLoad] All panels loaded — updating status bar
+[2026-07-29T09:18:55.054Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-29T09:18:55.092Z] INFO  [DispatchScripts] Wrote resolve-dist-path, run-hook, and run-cli scripts to C:\Users\rsubi\.jolli\jollimemory
+[2026-07-29T09:18:55.101Z] INFO  [DistPathWriter] Wrote dist-paths/vscode (version=0.99.9, distDir=c:\Users\rsubi\.vscode\extensions\jolli.jollimemory-vscode-0.99.9\dist)
+[2026-07-29T09:18:55.141Z] INFO  [SchemaV5Migration] Storage backend not initialized yet — skipping schema v5 migration (no data to migrate)
+[2026-07-29T09:18:55.141Z] INFO  [activate] Schema v5 migration: alreadyDone=false fresh=true migrated=0 skipped=0
+[2026-07-29T09:18:55.810Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to C:\Users\rsubi\ai-shopify-template-builder\.agents\skills\jolli-recall\SKILL.md
+[2026-07-29T09:18:55.817Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 1) to C:\Users\rsubi\ai-shopify-template-builder\.agents\skills\jolli-search\SKILL.md
+[2026-07-29T09:18:55.826Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 5) to C:\Users\rsubi\ai-shopify-template-builder\.agents\skills\jolli-local-run\SKILL.md
+[2026-07-29T09:18:55.838Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 4) to C:\Users\rsubi\ai-shopify-template-builder\.agents\skills\jolli-remote-run\SKILL.md
+[2026-07-29T09:18:55.857Z] INFO  [SkillInstaller] Wrote SKILL.md (revision 5) to C:\Users\rsubi\ai-shopify-template-builder\.agents\skills\jolli\SKILL.md
+[2026-07-29T09:18:56.058Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-29T09:18:56.062Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-07-29T09:18:56.062Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-07-29T09:18:56.062Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-07-29T09:18:56.213Z] INFO  [GitExclude] Updated C:\Users\rsubi\ai-shopify-template-builder\.git\info\exclude with 7 Jolli skill exclude paths
+[2026-07-29T09:18:56.233Z] INFO  [McpRegistration] Registered MCP server in C:\Users\rsubi\ai-shopify-template-builder\.mcp.json
+[2026-07-29T09:18:56.259Z] INFO  [JsonMcpWriter] Registered MCP server in C:\Users\rsubi\.gemini\settings.json
+[2026-07-29T09:18:56.268Z] INFO  [CodexTomlWriter] Registered Codex MCP server in C:\Users\rsubi\.codex\config.toml
+[2026-07-29T09:18:56.297Z] INFO  [GitHookInstaller] Git post-commit hook installed
+[2026-07-29T09:18:56.329Z] INFO  [GitHookInstaller] Git post-rewrite hook installed
+[2026-07-29T09:18:56.376Z] INFO  [GitHookInstaller] Git prepare-commit-msg hook installed
+[2026-07-29T09:18:56.403Z] INFO  [GitHookInstaller] Git post-merge hook installed
+[2026-07-29T09:18:56.437Z] INFO  [GitHookInstaller] Git pre-push hook installed
+[2026-07-29T09:18:56.448Z] INFO  [SessionTracker] Config saved to C:\Users\rsubi\.jolli\jollimemory
+[2026-07-29T09:18:56.449Z] INFO  [Installer] Codex CLI detected — enabled Codex session discovery
+[2026-07-29T09:18:56.468Z] INFO  [GeminiHookInstaller] Gemini AfterAgent hook installed
+[2026-07-29T09:18:56.497Z] INFO  [SessionTracker] Config saved to C:\Users\rsubi\.jolli\jollimemory
+[2026-07-29T09:18:56.497Z] INFO  [Installer] Gemini CLI detected — enabled Gemini session tracking
+[2026-07-29T09:18:56.503Z] INFO  [Installer] Skipping v5 migration on vscode-extension source — Extension.ts owns it with UI
+[2026-07-29T09:18:56.503Z] INFO  [Installer] Installation complete
+[2026-07-29T09:18:56.508Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-29T09:18:56.850Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=false, worktreeHooks=false, sessions=0, summaries=0, codex=true/undefined, gemini=true/undefined, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
+[2026-07-29T09:18:56.932Z] INFO  [StorageFactory] StorageFactory.create: storageMode=dual-write, projectPath=c:\Users\rsubi\ai-shopify-template-builder
+[2026-07-29T09:18:57.540Z] INFO  [StorageFactory] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-07-29T09:18:57.846Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Iw (fresh repo or backend read failed)
+[2026-07-29T09:18:58.309Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
+[2026-07-29T09:18:58.314Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-29T09:18:58.377Z] INFO  [Installer] Status: enabled=false, claude=false, git=false, geminiHook=true, worktreeHooks=false, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
+[2026-07-29T09:18:59.191Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
+[2026-07-29T09:18:59.248Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-29T09:19:00.184Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
+[2026-07-29T09:19:17.823Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-29T09:19:17.866Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-07-29T09:19:18.475Z] WARN  [ReadStorageResolver] createReadStorage: folder lacks index.json — falling back to orphan branch (migration incomplete, or folder wiped)
+[2026-07-29T09:19:18.738Z] WARN  [SummaryStore] loadIndex: index.json unreadable from Qr (fresh repo or backend read failed)
+[2026-07-29T09:19:18.965Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-29T09:19:25.540Z] INFO  [cmd] signIn invoked
+[2026-07-29T09:19:25.548Z] INFO  [AuthService] Opening browser for sign-in
+[2026-07-29T09:20:40.536Z] INFO  [SidebarWebviewProvider] pushMemories: 0 item(s)
+[2026-07-29T09:20:40.584Z] INFO  [SidebarWebviewProvider] pushCommits: 0 item(s), mode=empty
+[2026-07-29T09:21:06.605Z] INFO  [cmd] signIn invoked
+[2026-07-29T09:21:06.614Z] INFO  [AuthService] Opening browser for sign-in
+[2026-07-29T09:21:19.953Z] INFO  [uriHandler] Received callback vscode://jolli.jollimemory-vscode/auth-callback (2 params)
+[2026-07-29T09:21:20.224Z] INFO  [SessionTracker] Config saved to C:\Users\rsubi\.jolli\jollimemory
+[2026-07-29T09:21:20.234Z] INFO  [AuthService] Sign-in successful
+[2026-07-29T09:21:20.236Z] INFO  [Installer] Checking Jolli Memory status
+[2026-07-29T09:21:21.319Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=0, summaries=0, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/undefined, copilotChat=false, cline=false/undefined
