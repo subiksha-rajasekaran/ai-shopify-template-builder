@@ -454,3 +454,116 @@
 [2026-08-01T10:35:18.511Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
 [2026-08-01T10:35:18.511Z] INFO  [skills] detectSkills found 0 active (0 in registry)
 [2026-08-01T10:35:19.968Z] INFO  [Installer] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=2, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-01T10:35:58.481Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook started (source: message) ===
+[2026-08-01T10:35:58.715Z] INFO  [PrepareMsgHook] === Prepare-commit-msg hook finished ===
+[2026-08-01T10:36:02.115Z] INFO  [PostCommitHook] [trace=d2424eeddd3301b32a7464c70f8b3798] Detected operation: commit
+[2026-08-01T10:36:02.273Z] INFO  [PostCommitHook] [trace=d2424eeddd3301b32a7464c70f8b3798] Enqueued: type=commit hash=0f16a3b2
+[2026-08-01T10:36:02.273Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Launching background worker
+[2026-08-01T10:36:02.289Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Background worker spawned (PID: 11104)
+[2026-08-01T10:36:02.591Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] === Queue worker started === node=24.14.0 kind=vscode-plugin source=vscode pkgVer=0.99.10 cliVer=0.99.10 dist=c:\Users\rsubi\.vscode\extensions\jolli.jollimemory-vscode-0.99.10\dist
+[2026-08-01T10:36:02.602Z] INFO  [StorageFactory] [trace=d2424eeddd3301b32a7464c70f8b3798] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\rsubi\ai-shopify-template-builder
+[2026-08-01T10:36:02.972Z] INFO  [StorageFactory] [trace=d2424eeddd3301b32a7464c70f8b3798] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-01T10:36:02.977Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Processing queue entry: type=commit hash=0f16a3b2
+[2026-08-01T10:36:03.091Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Commit 0f16a3b2: feat: Update Jolli memory and ingest cooldown timestamps; ad
+[2026-08-01T10:36:03.092Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Commit: 0f16a3b2 - feat: Update Jolli memory and ingest cooldown timestamps; add new components and styles for Shopify Theme Builder (104ms)
+[2026-08-01T10:36:03.111Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Discovered 3 Copilot Chat session(s)
+[2026-08-01T10:36:03.827Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Git diff: 15 files changed, +1534 -26 (441ms)
+[2026-08-01T10:36:04.121Z] WARN  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Diff exceeds 60000-char budget (71579 chars) — prepending --stat file list and truncating body
+[2026-08-01T10:36:04.138Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Prompt blocks: plans=0 notes=0 references=0 (+0 track-only archived, not prompted) (AI soft-excluded 0)
+[2026-08-01T10:36:04.140Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798] Generating summary for commit 0f16a3b2
+[2026-08-01T10:36:04.140Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798] Context: transcript=0, files=15, lines=1534+26
+[2026-08-01T10:36:04.140Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] LLM call: action=summarize source=jolli-proxy
+[2026-08-01T10:36:04.141Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM call: action=summarize url=https://jolli.ai/api/push/llm/complete
+[2026-08-01T10:36:36.718Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM response: action=summarize latency=32575ms
+[2026-08-01T10:36:36.720Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798] Parsed 2 topic(s) from delimited text format
+[2026-08-01T10:36:36.721Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798] Summary parsed: 2 topic(s), response length: 4823 chars
+[2026-08-01T10:36:36.721Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798]   Topic 1: Rewrote project rules document for the Shopify Theme Builder AI agent
+[2026-08-01T10:36:36.721Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798]   Topic 2: Added reusable design-system UI components and Tailwind styling tokens
+[2026-08-01T10:36:36.721Z] INFO  [Summarizer] [trace=d2424eeddd3301b32a7464c70f8b3798] Recap (965 chars): This commit established the foundation for the AI Shopify Theme Builder project. The project's guidance document was rew
+[2026-08-01T10:36:36.721Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] API summary generated (32.6s)
+[2026-08-01T10:36:36.722Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Plan registry scan: found 0 uncommitted slug(s) on Agent.md-and-design-system: []
+[2026-08-01T10:36:36.722Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Plan association: detected 0 slug(s) from transcripts: []
+[2026-08-01T10:36:36.723Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Note registry scan: found 0 uncommitted note(s) on Agent.md-and-design-system: []
+[2026-08-01T10:36:36.723Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Note association: detected 0 note(s): []
+[2026-08-01T10:36:36.724Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Reference association: detected 0 ref(s) for branch Agent.md-and-design-system
+[2026-08-01T10:36:36.730Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Summary built for 0f16a3b2: recap=yes, topics=2, plans=absent, notes=absent, references=absent
+[2026-08-01T10:36:37.604Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Updated branch 'jollimemory/summaries/v3': 3 written, 0 deleted (via fast-import)
+[2026-08-01T10:36:37.615Z] INFO  [MetadataManager] [trace=d2424eeddd3301b32a7464c70f8b3798] Branch mapping created: Agent.md-and-design-system → Agent.md-and-design-system
+[2026-08-01T10:36:37.644Z] INFO  [MetadataManager] [trace=d2424eeddd3301b32a7464c70f8b3798] Manifest updated: Agent.md-and-design-system/feat-update-jolli-memory-and-ingest-cooldown-times-0f16a3b2.md (commit)
+[2026-08-01T10:36:37.644Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Markdown generated: Agent.md-and-design-system/feat-update-jolli-memory-and-ingest-cooldown-times-0f16a3b2.md
+[2026-08-01T10:36:37.653Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Wrote 3 files, deleted 0 (Add summary for 0f16a3b2: feat: Update Jolli memory and ingest cooldown time)
+[2026-08-01T10:36:37.653Z] INFO  [SummaryStore] [trace=d2424eeddd3301b32a7464c70f8b3798] Summary stored successfully for commit 0f16a3b2
+[2026-08-01T10:36:37.655Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Summary stored successfully for commit 0f16a3b2 (925ms, 0 plans, 0 notes, 0 references)
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] === Pipeline completed in 34.7s ===
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] === Summary content (2 topics) ===
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Topic: Rewrote project rules document for the Shopify Theme Builder AI agent
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798]   Trigger:   The repository's guidance document for AI-assisted development still contained boilerplate placeholder text left over from a generic Next.js starter template, giving no real direction for how AI contributions to this project should be scoped or built.
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798]   Response:  - Replaced the placeholder content in the project's guidance document with a comprehensive specification covering product scope (AI Shopify theme generation), supported tech stack (Next.js, InsForge, ImageKit, Jolli, CodeRabbit), and a 10-step contribution workflow.
+- Defined a provider-agnostic AI interface contract (project plan generation, streaming page generation, selection-based editing, Shopify section generation) so the app is not locked into a single AI vendor.
+- Added detailed rules for safe preview rendering (sandboxed iframe, no eval/inline scripts), Shopify theme export validation (required folder structure, schema blocks, no hardcoded products), and security boundaries (no exposing provider keys, credentials, or secrets to the browser).
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798]   Decisions: - **Provider-independent AI layer**: Rather than hardcoding a single AI vendor into the generation pipeline, the interface is designed so any provider can be swapped in via environment configuration, protecting the project from vendor lock-in as models change.
+- **Section-by-section generation instead of one large AI response**: Themes are built by generating and validating individual page sections in sequence rather than asking the AI to produce the whole project at once, improving reliability and making streamed previews possible.
+- **Strict separation of untrusted AI output from the live app**: Generated HTML/CSS is treated as untrusted and confined to a sandboxed preview, and all database, export, and image operations are pushed to server-only code, reducing the risk of malicious or broken AI output affecting real user data.
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Topic: Added reusable design-system UI components and Tailwind styling tokens
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798]   Trigger:   The builder needed a consistent set of visual building blocks (cards, inputs, tags, alerts, selects) and a shared color/typography system to match a defined Shopify Theme Builder design language.
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798]   Response:  - Added new presentational components: an alert banner for export success messages, a product card, a labeled text input, a template dropdown selector, and a removable tag/chip component, all under a new components directory.
+- Reworked the global stylesheet to define a full design token system (primary/neutral/semantic color variables, heading typography scale, custom border-radius utilities) and reusable button/card classes.
+- Added a reference layout document describing the full design system page structure (hero section, design tokens section, foundations, and component gallery) to guide future component and page work.
+[2026-08-01T10:36:37.656Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798]   Decisions: - **Component-first design system approach**: Individual UI pieces (card, input, select, tag, alert) were built as small standalone components with hardcoded example content rather than wiring them to live data yet, letting the visual design be locked in before functional integration.
+- **Custom Tailwind tokens over default theme**: Colors, radii, and typography were defined as explicit CSS variables and utility classes matching a specific brand palette instead of relying on Tailwind's default scale, ensuring the builder's visual identity stays consistent as more pages are built.
+[2026-08-01T10:36:37.749Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Processed 1 queue entries
+[2026-08-01T10:36:37.756Z] INFO  [SessionTracker] [trace=d2424eeddd3301b32a7464c70f8b3798] Enqueued queue operation: type=ingest tag=ingest file=1785580597754-00000001-e4577f6b-ingest.json
+[2026-08-01T10:36:37.760Z] INFO  [PushExecutor] [trace=d2424eeddd3301b32a7464c70f8b3798] Post-queue push trigger: scheduling drain for 1 newly generated summar(ies)
+[2026-08-01T10:36:37.763Z] INFO  [PushExecutor] [trace=d2424eeddd3301b32a7464c70f8b3798] processPushPending(post-queue): 1 pending entr(ies) (filtered to 1 hash(es))
+[2026-08-01T10:36:37.782Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] === Queue worker finished ===
+[2026-08-01T10:36:37.792Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Processing queue entry: type=ingest triggeredBy=post-commit
+[2026-08-01T10:36:37.999Z] INFO  [plans] detectPlans found 0 plans (0 in registry)
+[2026-08-01T10:36:37.999Z] INFO  [references] detectReferences(*) found 0 (0 in registry)
+[2026-08-01T10:36:38.000Z] INFO  [notes] detectNotes found 0 notes (0 in registry)
+[2026-08-01T10:36:38.000Z] INFO  [skills] detectSkills found 0 active (0 in registry)
+[2026-08-01T10:36:38.070Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] LLM call: action=route source=jolli-proxy
+[2026-08-01T10:36:38.070Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM call: action=route url=https://jolli.ai/api/push/llm/complete
+[2026-08-01T10:36:40.689Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM response: action=route latency=2619ms
+[2026-08-01T10:36:40.700Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] LLM call: action=reconcile source=jolli-proxy
+[2026-08-01T10:36:40.701Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-08-01T10:36:40.704Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] LLM call: action=reconcile source=jolli-proxy
+[2026-08-01T10:36:40.704Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM call: action=reconcile url=https://jolli.ai/api/push/llm/complete
+[2026-08-01T10:36:45.061Z] INFO  [PrePushHook] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] pre-push hook: remote=origin budget=3000ms
+[2026-08-01T10:36:45.239Z] INFO  [PushPendingStore] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] Enqueued 1 new push-pending entries (branch=Agent.md-and-design-system)
+[2026-08-01T10:36:45.243Z] INFO  [PrePushHook] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] pre-push: recorded 1 commit(s) across 1 pushed ref(s)
+[2026-08-01T10:36:45.314Z] INFO  [PrePushHook] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] pre-push: starting inline sync — 2742ms of budget remaining
+[2026-08-01T10:36:45.317Z] INFO  [PushExecutor] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] processPrePushInline: 1 commit(s) in this push, 2 pending entr(ies) on disk
+[2026-08-01T10:36:45.396Z] INFO  [PushExecutor] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] processPrePushInline: claimed 1/1 candidate(s)
+[2026-08-01T10:36:45.398Z] INFO  [StorageFactory] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\rsubi\ai-shopify-template-builder
+[2026-08-01T10:36:45.628Z] INFO  [StorageFactory] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-01T10:36:45.799Z] INFO  [PushExecutor] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] processPrePushInline: triage — withMemory=1 generating=0 mergedChildren=0
+[2026-08-01T10:36:46.577Z] INFO  [PushExecutor] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] processPrePushInline: pushing 1 commit(s) in one batch request
+[2026-08-01T10:36:48.141Z] WARN  [PushExecutor] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] processPrePushInline: batch request aborted at the deadline
+[2026-08-01T10:36:48.157Z] INFO  [PrePushHook] [trace=2cf3d8eab2b446d1cb8b41e567e8d9c4] pre-push: inline sync done — pushed=0 failed=0 noMemory=0 notAttempted=1 children=0 (deadline exceeded)
+[2026-08-01T10:36:55.869Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM response: action=reconcile latency=15167ms
+[2026-08-01T10:36:58.203Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM response: action=reconcile latency=17498ms
+[2026-08-01T10:36:58.762Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-01T10:36:58.768Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Wrote 1 files, deleted 0 (Update topic page jolli-memory-integration)
+[2026-08-01T10:36:59.338Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-01T10:36:59.342Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Wrote 1 files, deleted 0 (Update topic KB index (1 topics))
+[2026-08-01T10:36:59.989Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-01T10:36:59.994Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Wrote 1 files, deleted 0 (Update topic page shopify-theme-builder)
+[2026-08-01T10:37:00.540Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-01T10:37:00.545Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Wrote 1 files, deleted 0 (Update topic KB index (2 topics))
+[2026-08-01T10:37:01.115Z] INFO  [GitOps] [trace=d2424eeddd3301b32a7464c70f8b3798] Updated branch 'jollimemory/summaries/v3': 1 written, 0 deleted (via fast-import)
+[2026-08-01T10:37:01.120Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Wrote 1 files, deleted 0 (Update topic KB processed-source set)
+[2026-08-01T10:37:01.200Z] INFO  [Installer] [trace=d2424eeddd3301b32a7464c70f8b3798] Checking Jolli Memory status
+[2026-08-01T10:37:01.526Z] INFO  [StorageFactory] [trace=d2424eeddd3301b32a7464c70f8b3798] StorageFactory.create: storageMode=dual-write, projectPath=C:\Users\rsubi\ai-shopify-template-builder
+[2026-08-01T10:37:01.719Z] INFO  [StorageFactory] [trace=d2424eeddd3301b32a7464c70f8b3798] Storage mode: dual-write (primary=orphan, shadow=folder)
+[2026-08-01T10:37:02.080Z] INFO  [Installer] [trace=d2424eeddd3301b32a7464c70f8b3798] Status: enabled=true, claude=true, git=true, geminiHook=true, worktreeHooks=true, sessions=3, summaries=3, codex=true/true, gemini=true/true, enabledWorktrees=1, opencode=false/undefined, cursor=false/undefined, copilot=false/true, copilotChat=true, cline=false/undefined
+[2026-08-01T10:37:02.081Z] INFO  [QueueWorker] [trace=d2424eeddd3301b32a7464c70f8b3798] Ingest drained: 1 batches, 1 sources, held=[] (post-commit)
+[2026-08-01T10:37:02.422Z] INFO  [MetadataManager] [trace=d2424eeddd3301b32a7464c70f8b3798] Manifest unregistered 2 entries of type=wiki
+[2026-08-01T10:37:02.440Z] INFO  [MetadataManager] [trace=d2424eeddd3301b32a7464c70f8b3798] Manifest updated: _wiki/topic--jolli-memory-integration.md (wiki)
+[2026-08-01T10:37:02.450Z] INFO  [MetadataManager] [trace=d2424eeddd3301b32a7464c70f8b3798] Manifest updated: _wiki/topic--shopify-theme-builder.md (wiki)
+[2026-08-01T10:37:02.460Z] INFO  [MetadataManager] [trace=d2424eeddd3301b32a7464c70f8b3798] Manifest updated: _wiki/_index.md (wiki)
+[2026-08-01T10:37:02.460Z] INFO  [FolderStorage] [trace=d2424eeddd3301b32a7464c70f8b3798] Topic-KB wiki regenerated: 2 topics under C:\Users\rsubi\Documents\jolli\ai-shopify-template-builder-2\_wiki
+[2026-08-01T10:37:02.476Z] INFO  [GraphBuilder] [trace=d2424eeddd3301b32a7464c70f8b3798] Building knowledge graph incrementally for C:\Users\rsubi\Documents\jolli\ai-shopify-template-builder-2: 1 dirty, 1 new, 0 deleted, 0 clean
+[2026-08-01T10:37:02.477Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] LLM call: action=graph-units source=jolli-proxy
+[2026-08-01T10:37:02.477Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
+[2026-08-01T10:37:02.478Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] LLM call: action=graph-units source=jolli-proxy
+[2026-08-01T10:37:02.478Z] INFO  [LlmClient] [trace=d2424eeddd3301b32a7464c70f8b3798] Proxy LLM call: action=graph-units url=https://jolli.ai/api/push/llm/complete
