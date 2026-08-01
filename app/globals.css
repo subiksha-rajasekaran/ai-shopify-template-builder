@@ -1,26 +1,63 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Colors from the Design System Image */
+    --primary-500: #FF6B40;
+    --primary-400: #FFA283;
+    --primary-300: #FFD1C2;
+    --primary-200: #FFE6DC;
+    --primary-100: #FFF1EB;
+
+    --neutral-900: #0F172A;
+    --neutral-700: #334155;
+    --neutral-500: #64748B;
+    --neutral-300: #CBD5E1;
+    --neutral-100: #F8FAFC;
+    --neutral-50:  #FAFBFD;
+
+    --semantic-success: #22C55E;
+    --semantic-warning: #F59E0B;
+    --semantic-error:   #EF4444;
+    --semantic-info:    #3B82F6;
+    --semantic-purple:  #8B5CF6;
+
+    /* Base Typography Setup */
+    font-family: 'Inter', sans-serif;
+    color: var(--neutral-900);
+    background-color: var(--neutral-50);
   }
+
+  /* Custom Border Radius Utilities from Image */
+  .radius-none { border-radius: 0px; }
+  .radius-sm   { border-radius: 4px; }
+  .radius-md   { border-radius: 8px; }
+  .radius-lg   { border-radius: 12px; }
+  .radius-xl   { border-radius: 16px; }
+  .radius-2xl  { border-radius: 20px; }
+  .radius-full { border-radius: 9999px; }
+
+  /* Headings Setup */
+  h1 { @apply text-[36px] leading-[44px] font-bold; }
+  h2 { @apply text-[28px] leading-[36px] font-semibold; }
+  h3 { @apply text-[22px] leading-[28px] font-semibold; }
+  h4 { @apply text-[18px] leading-[24px] font-medium; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* Custom Buttons directly from your Design System image */
+  .btn-primary {
+    @apply bg-[#FF6B40] text-white px-4 py-2 font-medium transition-all radius-md hover:bg-[#FFA283] active:bg-[#FFA283]/90 disabled:opacity-50;
+  }
+  
+  .btn-secondary {
+    @apply border border-[#CBD5E1] text-[#334155] bg-white px-4 py-2 font-medium transition-all radius-md hover:bg-[#F8FAFC] disabled:opacity-50;
+  }
+
+  /* Card Layout from Component Examples */
+  .ui-card {
+    @apply bg-white p-4 border border-[#CBD5E1] radius-lg shadow-sm transition-shadow hover:shadow-md;
+  }
 }

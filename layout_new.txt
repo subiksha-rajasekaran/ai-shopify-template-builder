@@ -1,0 +1,566 @@
+SHOPIFY TEMPLATE BUILDER - DESIGN SYSTEM LAYOUT
+===============================================
+
+Page
+└── Main Container
+    ├── max-w-7xl mx-auto
+    ├── px-10 py-8
+    ├── bg-[#fafafa]
+    └── space-y-8
+
+────────────────────────────────────────────────────────────
+
+HEADER
+------
+
+<div class="flex items-center gap-3">
+
+    Logo
+        w-10 h-10
+
+    Brand Text
+        Shopify Theme Builder
+        Design System
+
+</div>
+
+Tailwind
+---------
+flex
+items-center
+gap-3
+
+font-bold
+text-xl
+
+text-orange-500
+text-sm
+
+────────────────────────────────────────────────────────────
+
+HERO SECTION
+------------
+
+<div class="grid grid-cols-12 gap-8">
+
+    Left Content
+    col-span-6
+
+    Illustration
+    col-span-3
+
+    Design Principles
+    col-span-3
+
+</div>
+
+────────────────────────────────────────────────────────────
+
+LEFT CONTENT
+
+Heading
+Description
+
+Tailwind
+
+space-y-6
+text-6xl
+font-bold
+leading-tight
+max-w-xl
+text-gray-900
+text-gray-600
+
+────────────────────────────────────────────────────────────
+
+CENTER
+
+Logo Illustration
+
+Tailwind
+
+flex
+justify-center
+items-center
+
+────────────────────────────────────────────────────────────
+
+RIGHT PANEL
+
+Design Principles Card
+
+Card
+│
+├── Principle
+├── Principle
+├── Principle
+└── Principle
+
+Each Item
+
+Icon
+Title
+Description
+
+Tailwind
+
+bg-white
+rounded-3xl
+border
+border-gray-200
+shadow-sm
+p-6
+space-y-5
+
+Each Row
+
+flex
+items-start
+gap-4
+
+────────────────────────────────────────────────────────────
+
+DESIGN TOKENS SECTION
+---------------------
+
+<div class="grid grid-cols-12 gap-6">
+
+    Colors
+    col-span-4
+
+    Typography
+    col-span-4
+
+    Buttons
+    col-span-4
+
+</div>
+
+Reusable Card
+
+bg-white
+rounded-2xl
+border
+border-gray-200
+shadow-sm
+p-6
+
+────────────────────────────────────────────────────────────
+
+COLORS CARD
+-----------
+
+Colors
+│
+├── Primary Palette
+├── Neutral Palette
+└── Semantic Palette
+
+Each Palette
+
+Label
+
+Grid
+└── Color
+└── Color
+└── Color
+└── Color
+└── Color
+
+Each Color
+
+Color Box
+Label
+Hex Code
+
+Tailwind
+
+grid
+grid-cols-5
+gap-4
+
+Color Box
+
+w-full
+h-10
+rounded-lg
+
+────────────────────────────────────────────────────────────
+
+TYPOGRAPHY CARD
+---------------
+
+Typography
+
+├── Large "Aa"
+├── Font Family
+├── Heading Styles
+└── Body Styles
+
+Layout
+
+flex
+gap-10
+
+Left
+
+Text Preview
+
+Right
+
+Typography Table
+
+Tailwind
+
+text-6xl
+font-bold
+
+space-y-3
+
+────────────────────────────────────────────────────────────
+
+BUTTONS CARD
+------------
+
+Buttons
+
+├── Primary
+├── Secondary
+├── Ghost
+└── Icon Buttons
+
+Each Row
+
+Label
+
+Default
+Hover
+Pressed
+Disabled
+
+Tailwind
+
+space-y-5
+
+Button
+
+h-10
+px-5
+rounded-lg
+font-medium
+transition-all
+
+────────────────────────────────────────────────────────────
+
+FOUNDATIONS SECTION
+-------------------
+
+<div class="grid grid-cols-12 gap-6">
+
+    Spacing
+    col-span-4
+
+    Radius
+    col-span-4
+
+    Shadows
+    col-span-4
+
+</div>
+
+────────────────────────────────────────────────────────────
+
+SPACING SCALE
+
+4
+8
+12
+16
+24
+32
+48
+64
+96
+
+Tailwind
+
+flex
+justify-between
+items-end
+
+────────────────────────────────────────────────────────────
+
+BORDER RADIUS
+
+None
+Sm
+Md
+Lg
+XL
+2XL
+Full
+
+Tailwind
+
+flex
+gap-5
+items-center
+
+────────────────────────────────────────────────────────────
+
+SHADOW SCALE
+
+Sm
+Md
+Lg
+XL
+2XL
+
+Tailwind
+
+flex
+justify-between
+
+────────────────────────────────────────────────────────────
+
+COMPONENTS SECTION
+------------------
+
+<div class="grid grid-cols-5 gap-6">
+
+    Product Card
+
+    Input
+
+    Select
+
+    Tags
+
+    Alert
+
+</div>
+
+────────────────────────────────────────────────────────────
+
+PRODUCT CARD
+
+Image
+
+Product Name
+
+Category
+
+Price
+
+Button
+
+Tailwind
+
+flex
+gap-4
+items-center
+
+────────────────────────────────────────────────────────────
+
+INPUT
+
+Label
+
+Input
+
+Helper Text
+
+Tailwind
+
+space-y-2
+
+rounded-lg
+border
+px-4
+py-2
+
+────────────────────────────────────────────────────────────
+
+SELECT
+
+Label
+
+Dropdown
+
+Tailwind
+
+rounded-lg
+border
+px-4
+py-2
+
+────────────────────────────────────────────────────────────
+
+TAGS
+
+Tag
+Tag
+Tag
+
+Tailwind
+
+flex
+gap-2
+flex-wrap
+
+rounded-full
+px-3
+py-1
+
+────────────────────────────────────────────────────────────
+
+ALERT
+
+Success Icon
+
+Message
+
+Close Button
+
+Tailwind
+
+flex
+justify-between
+items-center
+
+rounded-lg
+
+p-4
+
+────────────────────────────────────────────────────────────
+
+COMMON CARD COMPONENT
+
+<div class="
+bg-white
+rounded-2xl
+border
+border-gray-200
+shadow-sm
+p-6
+">
+
+────────────────────────────────────────────────────────────
+
+SPACING SYSTEM
+
+Outer Padding      p-10
+Section Gap        gap-8
+Grid Gap           gap-6
+Card Padding       p-6
+Small Gap          gap-2
+Medium Gap         gap-4
+Large Gap          gap-6
+Extra Gap          gap-8
+
+────────────────────────────────────────────────────────────
+
+TYPOGRAPHY SCALE
+
+Hero Title
+text-6xl
+font-bold
+
+Section Title
+text-xl
+font-semibold
+
+Card Heading
+text-lg
+font-semibold
+
+Body
+text-base
+text-gray-600
+
+Caption
+text-sm
+text-gray-500
+
+────────────────────────────────────────────────────────────
+
+BORDER RADIUS
+
+Buttons      rounded-lg
+Inputs       rounded-lg
+Cards        rounded-2xl
+Hero Card    rounded-3xl
+Tags         rounded-full
+
+────────────────────────────────────────────────────────────
+
+RESPONSIVE LAYOUT
+
+Desktop (1280px+)
+
+Hero
+6 | 3 | 3
+
+Design Tokens
+4 | 4 | 4
+
+Foundations
+4 | 4 | 4
+
+Components
+5 Columns
+
+──────────────────────
+
+Tablet
+
+Hero
+12
+6
+6
+
+Design Tokens
+6
+6
+12
+
+Foundations
+6
+6
+12
+
+Components
+2 Columns
+
+──────────────────────
+
+Mobile
+
+Everything
+
+grid-cols-1
+
+────────────────────────────────────────────────────────────
+
+COMPONENT HIERARCHY
+
+Page
+├── Header
+├── Hero
+│   ├── Title
+│   ├── Illustration
+│   └── Design Principles
+├── Design Tokens
+│   ├── Colors
+│   ├── Typography
+│   └── Buttons
+├── Foundations
+│   ├── Spacing
+│   ├── Radius
+│   └── Shadows
+└── Components
+    ├── Product Card
+    ├── Input
+    ├── Select
+    ├── Tags
+    └── Alert
